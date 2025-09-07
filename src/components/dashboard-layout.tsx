@@ -60,7 +60,7 @@ function Nav() {
     <SidebarMenu>
       {navItems.map(({ href, label, icon: Icon }) => (
         <SidebarMenuItem key={href}>
-          <Link href={href} passHref legacyBehavior>
+          <Link href={href} passHref>
             <SidebarMenuButton isActive={pathname === href} tooltip={label}>
               <Icon />
               <span>{label}</span>
